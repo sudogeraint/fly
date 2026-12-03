@@ -3,9 +3,8 @@ function setup() {
 }
 
 function draw() {
-    background(0);
+    background("yellow");
 
-    fill(0);
     text("🪰", mouseX, mouseY);
     textSize(24)
 }
