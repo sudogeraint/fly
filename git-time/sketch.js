@@ -1,7 +1,11 @@
 function setup() {
-    createCanvas(800, 600);
+    createCanvas(400, 400);
 }
 
 function draw() {
-    background(220);
+    background(0);
+
+    fill(0);
+    text("🪰", mouseX, mouseY);
+    textSize(24)
 }
